@@ -1,0 +1,1 @@
+SELECT * FROM dhl_project.shipments;
